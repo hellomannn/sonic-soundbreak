@@ -1,0 +1,107 @@
+[
+  {
+    "capability": "code",
+    "source": "Google AI Studio export: Vite + React 19 + Tailwind 4 single-page site (App, scroll story, characters, 14 minigames, media section)",
+    "outcome": "migrate",
+    "status": "verified",
+    "next_action": null
+  },
+  {
+    "capability": "assets",
+    "source": "public/assets/processed sprites and logos, 7 src/assets/images backdrops, 5 MP3 tracks in public/assets/aistudio",
+    "outcome": "migrate",
+    "status": "verified",
+    "next_action": null
+  },
+  {
+    "capability": "schema",
+    "source": "none detected",
+    "outcome": "not applicable",
+    "status": "verified",
+    "next_action": null
+  },
+  {
+    "capability": "records",
+    "source": "none; arcade high scores and playlist position are kept per device in browser storage",
+    "outcome": "preserve as-is",
+    "status": "verified",
+    "next_action": null
+  },
+  {
+    "capability": "auth identities",
+    "source": "none detected",
+    "outcome": "not applicable",
+    "status": "verified",
+    "next_action": null
+  },
+  {
+    "capability": "authorization",
+    "source": "none detected",
+    "outcome": "not applicable",
+    "status": "verified",
+    "next_action": null
+  },
+  {
+    "capability": "uploaded file bytes",
+    "source": "none (no user uploads)",
+    "outcome": "not applicable",
+    "status": "verified",
+    "next_action": null
+  },
+  {
+    "capability": "external providers",
+    "source": "@google/genai, express, dotenv listed in package.json but never imported; Google Fonts via link tag",
+    "outcome": "drop unused packages; keep Google Fonts",
+    "status": "verified",
+    "next_action": null
+  },
+  {
+    "capability": "public endpoints",
+    "source": "none (no server code)",
+    "outcome": "not applicable",
+    "status": "verified",
+    "next_action": null
+  },
+  {
+    "capability": "callbacks",
+    "source": "none",
+    "outcome": "not applicable",
+    "status": "verified",
+    "next_action": null
+  },
+  {
+    "capability": "webhooks",
+    "source": "none",
+    "outcome": "not applicable",
+    "status": "verified",
+    "next_action": null
+  },
+  {
+    "capability": "schedules",
+    "source": "none",
+    "outcome": "not applicable",
+    "status": "verified",
+    "next_action": null
+  },
+  {
+    "capability": "secrets",
+    "source": "GEMINI_API_KEY and APP_URL in .env.example are AI Studio platform values with no call sites; DISABLE_HMR is dev tooling",
+    "outcome": "not needed",
+    "status": "verified",
+    "next_action": null
+  },
+  {
+    "capability": "cutover",
+    "source": "public/_headers and _redirects (Cloudflare static hosting); robots.txt",
+    "outcome": "replace with Lovable hosting; keep robots.txt",
+    "status": "pending",
+    "next_action": "User publishes the Lovable app and retires the old AI Studio / Cloudflare deployment when ready"
+  },
+  {
+    "capability": "verification",
+    "source": "4 unit test files under src/utils",
+    "outcome": "migrate and run",
+    "status": "verified",
+    "next_action": null
+  }
+]
